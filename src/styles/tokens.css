@@ -1,0 +1,54 @@
+/* Virtiora IPTV design tokens: deep indigo-plum page, solid peach-rose main, pale lavender accent, 8-16px corners */
+:root {
+  --bg: #15122e;
+  --bg-2: #1b1738;
+  --bg-3: #231e45;
+  --panel: #211c44;
+  --panel-2: #2b2554;
+  --surface: rgba(35, 30, 69, 0.6);
+  --surface-2: rgba(43, 37, 84, 0.65);
+  --border: rgba(205, 198, 240, 0.13);
+  --border-strong: rgba(205, 198, 240, 0.26);
+
+  --text: #f3f0fc;
+  --text-2: #d3cdee;
+  --muted: #a9a2cc;
+
+  --c1: #f4a58f;
+  --c1-deep: #b35a44;
+  --c2: #c8bdf5;
+  --c3: #ddd6fb;
+  --c3-soft: #ece8fb;
+  --ink: #1e1226;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #f4a58f;
+  --grad-warm: #f4a58f;
+  --grad-text: linear-gradient(#f9c9ba, #f9c9ba);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 22px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

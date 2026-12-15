@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64">
+  <g>
+  <rect width="64" height="64" rx="16" fill="#f4a58f"/>
+  <path d="M14 17h10.5L32 38.5 39.5 17H50L36.5 50h-9z" fill="#1e1226"/>
+  <path d="M29 20.5l9 5.4-9 5.4z" fill="#c8bdf5"/></g>
+  <text x="76" y="43" font-family="Commissioner, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f3f0fc">Virtiora</text>
+  <rect x="190" y="18" width="52" height="30" rx="15" fill="#c8bdf5"/>
+  <text x="216" y="39" text-anchor="middle" font-family="Commissioner, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e1226">IPTV</text>
+</svg>
